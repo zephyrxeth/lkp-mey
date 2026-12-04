@@ -15,22 +15,23 @@
   .wrap{max-width:640px;margin:0 auto;padding:0 24px}
   header{background:rgba(10,22,51,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
   .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .pinyon{font-family:'Pinyon Script',cursive;font-weight:400;font-size:1.45em;line-height:0;letter-spacing:0}
   .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:#F1F6FF;text-decoration:none}
   .brand .mark{width:30px;height:30px;border-radius:9px;background:#2F6BEA;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px}
   main{position:relative;color:#fff;padding:72px 0 88px;min-height:calc(100vh - 68px);background:linear-gradient(160deg,#0A1633 0%,#12245A 55%,#1B3C8F 115%)}
   main::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
-  h1{position:relative;font-weight:700;font-size:clamp(32px,4.6vw,44px);line-height:1.07;letter-spacing:-.028em;margin-top:8px}
+  h1{font-weight:700;font-size:clamp(32px,4.6vw,44px);line-height:1.07;letter-spacing:-.028em;margin-top:8px}
   .script{font-family:'Pinyon Script',cursive;font-weight:400;color:#BBD0FF;position:absolute;left:-4px;top:-0.78em;font-size:1.4em;line-height:1;transform:rotate(-5deg);pointer-events:none}
   .lead{color:#BBD0F5;margin-top:14px;font-size:16px;max-width:520px}
-  form{background:#0E1D42;color:#F1F6FF;border-radius:20px;padding:30px;margin-top:36px;box-shadow:0 24px 60px -30px rgba(0,0,0,.5)}
+  form{background:rgba(255,255,255,.07);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);color:#F1F6FF;border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -12px 24px rgba(255,255,255,.06),0 24px 60px -30px rgba(0,0,0,.5);border-radius:20px;padding:30px;margin-top:36px}
   .field{margin-bottom:16px}
   label{display:block;font-size:12.5px;font-weight:600;color:#BBD0F5;margin-bottom:6px}
-  input,select{width:100%;border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:12px 14px;font:inherit;font-size:14.5px;color:#F1F6FF;background:rgba(255,255,255,.06);transition:border-color .15s,box-shadow .15s}
+  input,select{width:100%;border:1px solid rgba(255,255,255,.25);border-radius:12px;padding:12px 14px;font:inherit;font-size:14.5px;color:#F1F6FF;background:rgba(255,255,255,.08);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);transition:border-color .15s,box-shadow .15s}
   input:focus,select:focus{outline:none;border-color:#8FB0FF;box-shadow:0 0 0 3px rgba(47,107,234,.25)}
-  .field-err{font-size:12px;color:#FF8A8A;margin-top:6px;display:none}
+  .field-err{font-size:12px;font-weight:600;color:#FFC9C9;margin-top:6px;display:none}
   form .btn{width:100%;justify-content:center;margin-top:6px}
-  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;font-weight:600;font-size:14px;padding:12px 22px;border-radius:999px;border:0;box-shadow:0 6px 18px -8px rgba(0,0,0,.5);cursor:pointer;transition:transform .15s,filter .15s;font-family:inherit}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;font-weight:600;font-size:14px;padding:12px 22px;border-radius:999px;border:0;box-shadow:inset 0 1px 1px rgba(255,255,255,.45),inset 0 -10px 20px rgba(255,255,255,.12),0 6px 18px -8px rgba(0,0,0,.5);cursor:pointer;transition:transform .15s,filter .15s;font-family:inherit}
   .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
   .form-note{font-size:12.5px;color:#8FA5CF;margin-top:12px;text-align:center}
 </style>
@@ -38,13 +39,13 @@
 <body>
 <header>
   <div class="wrap nav" style="max-width:1140px">
-    <a class="brand" href="/"><span class="mark">MEY</span> LKP MEY</a>
+    <a class="brand" href="/"><span class="mark">MEY</span> LKP <span class="pinyon">MEY</span></a>
     <a class="btn" href="https://wa.me/6285861133614?text=Halo%20LPK%20MEY%2C%20saya%20mau%20konsultasi%20gratis." target="_blank" rel="noopener" style="padding:9px 18px">Chat admin</a>
   </div>
 </header>
 <main>
   <div class="wrap">
-    <h1><span class="script" aria-hidden="true">sampai</span>Sampai ketemu di kelas.</h1>
+    <h1>Sampai ketemu di kelas.</h1>
     <p class="lead">Isi formulir, tim kami hubungi lewat WhatsApp untuk konsultasi gratis.</p>
     <form id="form-daftar" novalidate>
       <div class="field">
