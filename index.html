@@ -179,7 +179,17 @@
     .ticker-track{gap:34px}
     header .wrap,.fbase{padding-left:max(20px,env(safe-area-inset-left));padding-right:max(20px,env(safe-area-inset-right))}
     .fbase{padding-bottom:max(16px,env(safe-area-inset-bottom))}
-  }</style>
+  }
+  /* === glass v2 upgrade (dark) === */
+  .panel,.badge,.nav-cta .btn.ghost{position:relative;overflow:hidden;isolation:isolate;
+    backdrop-filter:blur(28px) saturate(190%) brightness(1.12);-webkit-backdrop-filter:blur(28px) saturate(190%) brightness(1.12)}
+  .panel::before,.badge::before,.nav-cta .btn.ghost::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
+    background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.08) 40%,rgba(143,176,255,.3) 70%,rgba(255,255,255,.4));
+    -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
+  .panel::after,.badge::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
+    background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 45%,rgba(143,176,255,.08) 70%,rgba(255,255,255,.06));
+    box-shadow:inset 0 1px 1px rgba(255,255,255,.35),inset 0 -1px 1px rgba(143,176,255,.2)}
+  .panel>*{position:relative;z-index:3}</style>
 </head>
 <body data-slide="rtl">
 <div class="curtain" aria-hidden="true"></div>
