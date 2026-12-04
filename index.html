@@ -45,10 +45,8 @@
   @media(max-width:820px){.nav ul{display:none}}
 
   /* hero */
-   .hero{position:relative;overflow:hidden;padding:0;background:#060608 url('glitch.svg') center/cover no-repeat;padding:8px 0}
-  .poster-lock{position:relative;margin:6px 0 30px;line-height:.9;white-space:nowrap}
-  .poster-lock .lk{font-weight:700;font-size:clamp(54px,8.5vw,120px);letter-spacing:-.03em;color:#fff}
-  .poster-lock .pinyon{font-family:'Pinyon Script',cursive;font-weight:400;font-size:clamp(72px,11.5vw,168px);line-height:1;color:#fff;margin-left:-.14em;position:relative;top:.16em}
+   .hero{position:relative;overflow:hidden;padding:0;background:linear-gradient(165deg,#0E1E45 0%,#0A1633 55%,#0D214E 100%);padding:8px 0}
+
   .hero::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.09;mix-blend-mode:overlay;
     background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
   .hero .grid{display:grid;grid-template-columns:1.15fr .85fr;gap:56px;padding-block:104px 112px;align-items:center}
@@ -161,8 +159,7 @@
   <div class="wrap grid">
     <div>
       <span class="badge"><span class="dot"></span>Terdaftar resmi · Kemendikdasmen · Angkatan baru [TANGGAL MULAI]</span>
-      <div class="poster-lock" aria-hidden="true"><span class="lk">LKP</span><span class="pinyon">Mey</span></div>
-      <h1 style="color:#fff">Pelatihan tata kecantikan<br>yang bikin kamu <span class="serif">siap kerja.</span></h1>
+      <h1>Pelatihan tata kecantikan<br>yang bikin kamu <span class="serif">siap kerja.</span></h1>
       <p class="lead">Tingkatkan keterampilan, raih sertifikat pelatihan, dan wujudkan karir maupun usaha di bidang kecantikan bersama LKP MEY.</p>
       <div class="actions">
         <a class="btn" href="#program">Lihat program</a>
