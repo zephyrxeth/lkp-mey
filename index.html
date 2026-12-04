@@ -57,7 +57,7 @@
   h1 .serif{font-style:italic;color:#8FB0FF;font-size:1.02em;letter-spacing:-.01em}
   .hero .actions{display:flex;gap:12px;margin-top:34px;flex-wrap:wrap}
   .hero .note{margin-top:22px;font-size:13px;color:#9AA0AC}
-  .panel{background:rgba(241,246,255,.1);backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);border:1px solid rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -12px 24px rgba(255,255,255,.06),0 24px 60px -30px rgba(0,0,0,.55);border-radius:24px;padding:26px;color:#F1F6FF;position:relative;overflow:hidden;isolation:isolate}
+  .panel{background:rgba(255,255,255,.05);backdrop-filter:blur(24px) saturate(160%);-webkit-backdrop-filter:blur(24px) saturate(160%);border:1px solid rgba(143,176,255,.28);box-shadow:inset 0 1px 0 rgba(255,255,255,.18),0 24px 60px -30px rgba(0,0,0,.5);border-radius:24px;padding:26px;color:#F1F6FF;position:relative;overflow:hidden;isolation:isolate}
   .panel::after{content:"";position:absolute;inset:auto -30% -55% auto;width:320px;height:320px;border-radius:50%;background:radial-gradient(circle,rgba(255,255,255,.08),transparent 62%);z-index:-1}
   .panel h3{font-size:24px;margin:8px 0 18px;font-weight:700;letter-spacing:-.01em}
   .plist{display:grid;gap:10px}
@@ -183,13 +183,13 @@
   /* === glass v2 upgrade (dark) === */
   .panel,.badge,.nav-cta .btn.ghost{position:relative;overflow:hidden;isolation:isolate;
     backdrop-filter:blur(28px) saturate(190%) brightness(1.12);-webkit-backdrop-filter:blur(28px) saturate(190%) brightness(1.12)}
-  .panel::before,.badge::before,.nav-cta .btn.ghost::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
+  .badge::before,.nav-cta .btn.ghost::before{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;
     background:linear-gradient(135deg,rgba(255,255,255,.55),rgba(255,255,255,.08) 40%,rgba(143,176,255,.3) 70%,rgba(255,255,255,.4));
     -webkit-mask:linear-gradient(#fff 0 0) content-box,linear-gradient(#fff 0 0);-webkit-mask-composite:xor;mask-composite:exclude;pointer-events:none;z-index:2}
-  .panel::after,.badge::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
+  .badge::after{content:"";position:absolute;inset:0;border-radius:inherit;pointer-events:none;z-index:1;
     background:linear-gradient(160deg,rgba(255,255,255,.14),rgba(255,255,255,0) 45%,rgba(143,176,255,.08) 70%,rgba(255,255,255,.06));
     box-shadow:inset 0 1px 1px rgba(255,255,255,.35),inset 0 -1px 1px rgba(143,176,255,.2)}
-  .panel>*{position:relative;z-index:3}</style>
+  </style>
 </head>
 <body data-slide="rtl">
 <div class="curtain" aria-hidden="true"></div>
@@ -223,10 +223,10 @@
     <aside class="panel" aria-label="Ringkasan program">
       <h2 data-speed="0.07" style="font-size:21px;font-weight:600;letter-spacing:-.015em;margin:0 0 18px">Empat program, pilih jalur yang paling kamu suka.</h2>
       <div class="plist">
-        <div class="prow" data-speed="0.04"><span>Makeup Artist</span><span>01</span></div>
-        <div class="prow" data-speed="-0.04"><span>Hair Do &amp; Styling</span><span>02</span></div>
-        <div class="prow" data-speed="0.04"><span>Perawatan Kulit &amp; Facial</span><span>03</span></div>
-        <div class="prow" data-speed="-0.04"><span>Nail Art</span><span>04</span></div>
+        <div class="prow"><span>Makeup Artist</span><span>01</span></div>
+        <div class="prow"><span>Hair Do &amp; Styling</span><span>02</span></div>
+        <div class="prow"><span>Perawatan Kulit &amp; Facial</span><span>03</span></div>
+        <div class="prow"><span>Nail Art</span><span>04</span></div>
       </div>
       <p class="foot">Kejuruan tata kecantikan: tata rias, rambut, dan kulit.</p>
     </aside>
