@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Daftar Kelas — LKP MEY</title>
+<meta name="description" content="Formulir pendaftaran kelas LKP MEY — lembaga pelatihan tata kecantikan di Soreang, Kabupaten Bandung.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300..800&family=Figtree:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+  :root{--blue:#2F6BEA;--navy:#0A1633;--ice:#1B2C5C;--ice-2:#0E1D42;--ink:#F1F6FF;--muted:#A9BCDF;--line:rgba(255,255,255,.16);--hairline:rgba(255,255,255,.14);--grad:linear-gradient(120deg,#1F52D6,#2F6BEA 55%,#7FA6F5)}
+  *{margin:0;padding:0;box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+  body{font-family:'Figtree',system-ui,sans-serif;color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+  .wrap{max-width:640px;margin:0 auto;padding:0 24px}
+  header{background:rgba(10,22,51,.85);backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+  .nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+  .brand{display:flex;align-items:center;gap:10px;font-weight:800;font-size:17px;color:#F1F6FF;text-decoration:none}
+  .brand .mark{width:30px;height:30px;border-radius:9px;background:#2F6BEA;display:grid;place-items:center;color:#fff;font-weight:800;font-size:12px}
+  main{position:relative;color:#fff;padding:72px 0 88px;min-height:calc(100vh - 68px);background:linear-gradient(160deg,#0A1633 0%,#12245A 55%,#1B3C8F 115%)}
+  main::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:.08;mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='2'/%3E%3C/filter%3E%3Crect width='160' height='160' filter='url(%23n)'/%3E%3C/svg%3E")}
+  h1{position:relative;font-weight:700;font-size:clamp(32px,4.6vw,44px);line-height:1.07;letter-spacing:-.028em;margin-top:8px}
+  .script{font-family:'Pinyon Script',cursive;font-weight:400;color:#BBD0FF;position:absolute;left:-4px;top:-0.78em;font-size:1.4em;line-height:1;transform:rotate(-5deg);pointer-events:none}
+  .lead{color:#BBD0F5;margin-top:14px;font-size:16px;max-width:520px}
+  form{background:#0E1D42;color:#F1F6FF;border-radius:20px;padding:30px;margin-top:36px;box-shadow:0 24px 60px -30px rgba(0,0,0,.5)}
+  .field{margin-bottom:16px}
+  label{display:block;font-size:12.5px;font-weight:600;color:#BBD0F5;margin-bottom:6px}
+  input,select{width:100%;border:1px solid rgba(255,255,255,.2);border-radius:12px;padding:12px 14px;font:inherit;font-size:14.5px;color:#F1F6FF;background:rgba(255,255,255,.06);transition:border-color .15s,box-shadow .15s}
+  input:focus,select:focus{outline:none;border-color:#8FB0FF;box-shadow:0 0 0 3px rgba(47,107,234,.25)}
+  .field-err{font-size:12px;color:#FF8A8A;margin-top:6px;display:none}
+  form .btn{width:100%;justify-content:center;margin-top:6px}
+  .btn{display:inline-flex;align-items:center;gap:8px;background:var(--grad);color:#fff;font-weight:600;font-size:14px;padding:12px 22px;border-radius:999px;border:0;box-shadow:0 6px 18px -8px rgba(0,0,0,.5);cursor:pointer;transition:transform .15s,filter .15s;font-family:inherit}
+  .btn:hover{filter:brightness(1.08);transform:translateY(-1px)}
+  .form-note{font-size:12.5px;color:#8FA5CF;margin-top:12px;text-align:center}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap nav" style="max-width:1140px">
+    <a class="brand" href="/"><span class="mark">MEY</span> LKP MEY</a>
+    <a class="btn" href="https://wa.me/6285861133614?text=Halo%20LPK%20MEY%2C%20saya%20mau%20konsultasi%20gratis." target="_blank" rel="noopener" style="padding:9px 18px">Chat admin</a>
+  </div>
+</header>
+<main>
+  <div class="wrap">
+    <h1><span class="script" aria-hidden="true">sampai</span>Sampai ketemu di kelas.</h1>
+    <p class="lead">Isi formulir, tim kami hubungi lewat WhatsApp untuk konsultasi gratis.</p>
+    <form id="form-daftar" novalidate>
+      <div class="field">
+        <label for="nama">Nama lengkap</label>
+        <input id="nama" name="nama" type="text" autocomplete="name" placeholder="Nama kamu" required>
+        <div class="field-err" id="err-nama">Isi nama dulu ya.</div>
+      </div>
+      <div class="field">
+        <label for="wa">Nomor WhatsApp</label>
+        <input id="wa" name="wa" type="tel" inputmode="numeric" autocomplete="tel" placeholder="08xx xxxx xxxx" required>
+        <div class="field-err" id="err-wa">Isi nomor WhatsApp yang aktif.</div>
+      </div>
+      <div class="field">
+        <label for="program">Program yang diminati</label>
+        <select id="program" name="program">
+          <option style="color:#F1F6FF">Makeup Artist</option>
+          <option style="color:#F1F6FF">Hair Do &amp; Styling</option>
+          <option style="color:#F1F6FF">Perawatan Kulit &amp; Facial</option>
+          <option style="color:#F1F6FF">Nail Art</option>
+        </select>
+      </div>
+      <button class="btn" type="submit">Kirim &amp; konsultasi gratis</button>
+      <p class="form-note">Terhubung langsung ke WhatsApp admin — tanpa biaya.</p>
+    </form>
+  </div>
+</main>
+<script>
+  const form = document.getElementById('form-daftar');
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const nama = form.nama.value.trim();
+    const wa = form.wa.value.replace(/[^0-9]/g, '');
+    document.getElementById('err-nama').style.display = nama ? 'none' : 'block';
+    document.getElementById('err-wa').style.display = wa.length >= 9 ? 'none' : 'block';
+    if (!nama || wa.length < 9) return;
+    const prog = form.program.value;
+    const text = encodeURIComponent(`Halo LKP MEY, saya ${nama}. Saya mau konsultasi soal program ${prog}.`);
+    const url = `https://wa.me/6285861133614?text=${text}`;
+    fetch('/api/daftar', { method: 'POST', headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({ nama, wa, program: prog }) }).catch(() => {});
+    window.open(url, '_blank');
+    form.reset();
+  });
+</script>
+</body>
+</html>
